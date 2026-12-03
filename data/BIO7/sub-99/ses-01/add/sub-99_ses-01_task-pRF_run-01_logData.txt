@@ -53,7 +53,8 @@ bar pass 3 trial offset 47bar pass 3 trial onset 48
 bar pass 3 trial offset 48bar pass 4 trial onset 49
 bar pass 3 stopped
 bar pass 4 started
-bar pass 4 stimulus probe onset 49bar pass 4 trial offset 49bar pass 4 trial onset 50
+bar pass 4 stimulus probe onset 49bar pass 4 event mri_trigger
+bar pass 4 trial offset 49bar pass 4 trial onset 50
 bar pass 4 stimulus probe onset 50bar pass 4 trial offset 50bar pass 4 trial onset 51
 bar pass 4 stimulus probe onset 51bar pass 4 trial offset 51bar pass 4 trial onset 52
 bar pass 4 stimulus probe onset 52bar pass 4 trial offset 52bar pass 4 trial onset 53
